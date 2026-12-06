@@ -1,18 +1,836 @@
 [
-{"id":"base","name":"52 Chiswell Street","category":"base","icon":"🏨","area":"Jeres base","address":"52 Chiswell Street, London EC1Y 4SA","lat":51.52055,"lng":-0.09331,"description":"Det centrale udgangspunkt for alle ture — tæt på Barbican, St Paul's, Leadenhall Market og Spitalfields.","tip":"Start dagen med City-ruten mod Leadenhall og Spitalfields; gå hjem via St Paul's og en varm pub.","when":"Alle dage","tags":["hotel","base","chiswell"]},
-{"id":"leadenhall-market","name":"Leadenhall Market","category":"lights","icon":"✨","area":"City of London","address":"Gracechurch Street, London EC3V 1LT","lat":51.5126,"lng":-0.0837,"description":"Victoriansk overdækket marked med 26 fods juletræ, lys, garlands og daglig julesne.","tip":"Kom efter mørkets frembrud — det er en af de hyggeligste og mest fotogene juleoplevelser tæt på basen.","when":"19. nov. 2026 – jan. 2027","url":"https://leadenhallmarket.co.uk/christmas-at-leadenhall-market-2026/","tags":["snow","tree","market"]},
-{"id":"spitalfields","name":"Old Spitalfields Market","category":"market","icon":"🛍️","area":"Spitalfields","address":"16 Horner Square, London E1 6EW","lat":51.5197,"lng":-0.0753,"description":"Tørt, overdækket marked med designere, vintage, gaver og street food — perfekt i decembervejr.","tip":"Kombinér med Brick Lane og Christ Church Spitalfields. Gå fra basen via Liverpool Street.","when":"Dagligt i julesæsonen","url":"https://oldspitalfieldsmarket.com/","tags":["gifts","vintage","food"]},
-{"id":"st-pauls","name":"St Paul's Cathedral","category":"sight","icon":"🏛️","area":"City","address":"St Paul's Churchyard, London EC4M 8AD","lat":51.5138,"lng":-0.0984,"description":"Smuk juleudsmykning, koncerter og en klassisk London-rute kun få minutters gang fra jer.","tip":"Gå rundt om katedralen i blå time og fortsæt til Millennium Bridge og Tate Modern.","when":"Advent og jul","url":"https://www.stpaul.co.uk/christmas/","tags":["cathedral","carols","city"]},
-{"id":"tower-bridge","name":"Tower Bridge & The Shard view","category":"sight","icon":"🌉","area":"Thames","address":"Tower Bridge, London SE1 2UP","lat":51.5055,"lng":-0.0754,"description":"London-ikon med flot aftenudsigt over The City og julelysene langs Themsen.","tip":"Tag turen langs floden fra Tower Bridge mod Leadenhall for en stærk første aften i London.","when":"Aften","url":"https://www.visitlondon.com/things-to-do/place/427028-tower-bridge","tags":["river","photos","walk"]},
-{"id":"borough-market","name":"Borough Market","category":"food","icon":"🍷","area":"Southwark","address":"8 Southwark Street, London SE1 1TL","lat":51.5055,"lng":-0.0910,"description":"Londons mest stemningsfulde madmarked med vintermad, ost, søde sager og varme drikke.","tip":"Gå tidligt og spis jer gennem markedet; fortsæt bagefter over Millennium Bridge mod St Paul's.","when":"Man–lør; tjek juleåbning","url":"https://boroughmarket.org.uk/","tags":["food","market","gourmet"]},
-{"id":"southbank","name":"Southbank Centre Winter Market","category":"market","icon":"🎁","area":"South Bank","address":"Queen's Walk, London SE1 8XX","lat":51.5058,"lng":-0.1167,"description":"Gratis alpe-inspireret julemarked langs Themsen med glühwein, bratwurst, håndværk og lys.","tip":"Bedst efter mørkets frembrud. Kombinér med London Eye, National Theatre og en tur langs floden.","when":"2. nov. 2026 – 4. jan. 2027","url":"https://www.southbankcentre.co.uk/activity/winter-market/","tags":["gluhwein","river","food"]},
-{"id":"covent-garden","name":"Covent Garden Christmas","category":"lights","icon":"🎄","area":"Covent Garden","address":"Covent Garden Piazza, London WC2E 8RF","lat":51.5118,"lng":-0.1230,"description":"Over 300.000 lys, gigantiske klokker, spejlkugler, 50 ft træ og sne hver time i december.","tip":"Planlæg besøget mellem 12 og 21 — sneen falder på slaget hver time fra 4. december.","when":"Fra 12. nov. 2026 · sne 4.–31. dec.","url":"https://covent-garden.london/covent-garden-christmas-market-2026","tags":["snow","tree","lights"]},
-{"id":"somerset-house","name":"Skate at Somerset House","category":"skate","icon":"⛸️","area":"Strand","address":"Somerset House, Strand, London WC2R 1LA","lat":51.5113,"lng":-0.1170,"description":"Skøjtebane i en storslået gård under juletræ og lys — booket session.","tip":"Book på forhånd og læg det sammen med Covent Garden og Seven Dials samme eftermiddag.","when":"11. nov. 2026 – 10. jan. 2027","url":"https://www.somersethouse.org.uk/skate","tags":["ice","booking","strand"]},
-{"id":"trafalgar","name":"Trafalgar Square Christmas Tree","category":"lights","icon":"🎄","area":"West End","address":"Trafalgar Square, London WC2N 5DS","lat":51.5080,"lng":-0.1281,"description":"Det ikoniske norske juletræ foran National Gallery — Londons mest klassiske julefoto.","tip":"Se træet efter Covent Garden og fortsæt til Leicester Square, Regent Street og Carnaby Street.","when":"December","url":"https://www.visitlondon.com/things-to-do/place/17789-trafalgar-square","tags":["tree","free","photo"]},
-{"id":"regent-carnaby","name":"Regent Street & Carnaby Street","category":"lights","icon":"💡","area":"Soho / Mayfair","address":"Regent Street & Carnaby Street, London W1","lat":51.5123,"lng":-0.1410,"description":"Regent Streets lysende engle og Carnabys farverige 90'er-tema er en obligatorisk julegåtur.","tip":"Gå ruten: Regent Street → Piccadilly → Carnaby → Soho. Tag den efter kl. 16, når lysene står skarpt.","when":"Regent 5. nov.–5. jan.; Carnaby fra 4. nov.","url":"https://www.visitlondon.com/things-to-do/whats-on/christmas/best-christmas-lights-in-london","tags":["lights","soho","shopping"]},
-{"id":"oxford-street","name":"Oxford Street Christmas Lights","category":"lights","icon":"⭐","area":"West End","address":"Oxford Street, London W1","lat":51.5152,"lng":-0.1416,"description":"Storby-jul med lys over Europas travle shoppinggade og Harry Potter-inspireret butikseventyr.","tip":"Kombinér med Regent Street og Selfridges; gå helst på hverdagsaften for færre mennesker.","when":"November–begyndelsen af januar","url":"https://www.visitlondon.com/things-to-do/place/5042973-oxford-street","tags":["lights","shopping","west end"]},
-{"id":"winter-wonderland","name":"Hyde Park Winter Wonderland","category":"skate","icon":"🎡","area":"Hyde Park","address":"Hyde Park, London W2 2UH","lat":51.5073,"lng":-0.1657,"description":"Londons store juleunivers med attraktioner, skøjtebane, shows, marked og festlig stemning.","tip":"Bestil timed entry. Sæt mindst en halv dag af og aftal på forhånd, hvilke attraktioner I vil betale for.","when":"19. nov. 2026 – 3. jan. 2027","url":"https://hydeparkwinterwonderland.com/","tags":["rides","ice","tickets"]},
-{"id":"seven-dials","name":"Seven Dials & Neal's Yard","category":"lights","icon":"🕯️","area":"Covent Garden","address":"Seven Dials, London WC2H","lat":51.5144,"lng":-0.1268,"description":"Små, charmerende gader, gårdrum og butikker med særlig London-julestemning.","tip":"Perfekt lille omvej mellem Covent Garden og Soho — kig ind i Neal's Yard i dagslys.","when":"Dagligt","url":"https://www.sevendials.co.uk/","tags":["cozy","streets","shopping"]},
-{"id":"christmas-kew","name":"Christmas at Kew","category":"lights","icon":"🌟","area":"Kew","address":"Royal Botanic Gardens, Kew TW9 3AE","lat":51.4788,"lng":-0.2950,"description":"Stor lyssti gennem Kew Gardens med installationer, musik og varm kakao — en særlig aftenstur.","tip":"Det er en udflugt, men en af Londons bedste juleoplevelser. Book en tidsindgang og tag varmt tøj på.","when":"Udvalgte aftener fra 13. nov. 2026","url":"https://www.kew.org/kew-gardens/whats-on/christmas-at-kew","tags":["light trail","evening","booking"]},
-{"id":"greenwich","name":"Greenwich Market & Lantern Parade","category":"market","icon":"🏮","area":"Greenwich","address":"Greenwich Market, London SE10 9HZ","lat":51.4816,"lng":-0.0090,"description":"Historisk marked, maritime omgivelser og en hyggelig juleudflugt væk fra centrum.","tip":"Vælg Greenwich hvis I vil have en roligere dag med marked, Cutty Sark og Old Royal Naval College.","when":"Marked dagligt; parade 18. nov. 2026","url":"https://www.greenwichmarket.london/","tags":["market","lanterns","day trip"]}
+  {
+    "id": "base",
+    "name": "52 Chiswell Street",
+    "category": "base",
+    "icon": "🏨",
+    "area": "Jeres base",
+    "address": "52 Chiswell Street, London EC1Y 4SA",
+    "lat": 51.52055,
+    "lng": -0.09331,
+    "description": "Det centrale udgangspunkt for alle ture — tæt på Barbican, St Paul's, Leadenhall Market og Spitalfields.",
+    "tip": "Start dagen med City-ruten mod Leadenhall og Spitalfields; gå hjem via St Paul's og en varm pub.",
+    "when": "Alle dage",
+    "tags": [
+      "hotel",
+      "base",
+      "chiswell"
+    ]
+  },
+  {
+    "id": "leadenhall-market",
+    "name": "Leadenhall Market",
+    "category": "lights",
+    "icon": "✨",
+    "area": "City of London",
+    "address": "Gracechurch Street, London EC3V 1LT",
+    "lat": 51.5126,
+    "lng": -0.0837,
+    "description": "Victoriansk overdækket marked med 26 fods juletræ, lys, garlands og daglig julesne.",
+    "tip": "Kom efter mørkets frembrud — det er en af de hyggeligste og mest fotogene juleoplevelser tæt på basen.",
+    "when": "19. nov. 2026 – jan. 2027",
+    "url": "https://leadenhallmarket.co.uk/christmas-at-leadenhall-market-2026/",
+    "tags": [
+      "snow",
+      "tree",
+      "market"
+    ]
+  },
+  {
+    "id": "spitalfields",
+    "name": "Old Spitalfields Market",
+    "category": "market",
+    "icon": "🛍️",
+    "area": "Spitalfields",
+    "address": "16 Horner Square, London E1 6EW",
+    "lat": 51.5197,
+    "lng": -0.0753,
+    "description": "Tørt, overdækket marked med designere, vintage, gaver og street food — perfekt i decembervejr.",
+    "tip": "Kombinér med Brick Lane og Christ Church Spitalfields. Gå fra basen via Liverpool Street.",
+    "when": "Dagligt i julesæsonen",
+    "url": "https://oldspitalfieldsmarket.com/",
+    "tags": [
+      "gifts",
+      "vintage",
+      "food"
+    ]
+  },
+  {
+    "id": "st-pauls",
+    "name": "St Paul's Cathedral",
+    "category": "sight",
+    "icon": "🏛️",
+    "area": "City",
+    "address": "St Paul's Churchyard, London EC4M 8AD",
+    "lat": 51.5138,
+    "lng": -0.0984,
+    "description": "Smuk juleudsmykning, koncerter og en klassisk London-rute kun få minutters gang fra jer.",
+    "tip": "Gå rundt om katedralen i blå time og fortsæt til Millennium Bridge og Tate Modern.",
+    "when": "Advent og jul",
+    "url": "https://www.stpaul.co.uk/christmas/",
+    "tags": [
+      "cathedral",
+      "carols",
+      "city"
+    ]
+  },
+  {
+    "id": "tower-bridge",
+    "name": "Tower Bridge & The Shard view",
+    "category": "sight",
+    "icon": "🌉",
+    "area": "Thames",
+    "address": "Tower Bridge, London SE1 2UP",
+    "lat": 51.5055,
+    "lng": -0.0754,
+    "description": "London-ikon med flot aftenudsigt over The City og julelysene langs Themsen.",
+    "tip": "Tag turen langs floden fra Tower Bridge mod Leadenhall for en stærk første aften i London.",
+    "when": "Aften",
+    "url": "https://www.visitlondon.com/things-to-do/place/427028-tower-bridge",
+    "tags": [
+      "river",
+      "photos",
+      "walk"
+    ]
+  },
+  {
+    "id": "borough-market",
+    "name": "Borough Market",
+    "category": "food",
+    "icon": "🍷",
+    "area": "Southwark",
+    "address": "8 Southwark Street, London SE1 1TL",
+    "lat": 51.5055,
+    "lng": -0.091,
+    "description": "Londons mest stemningsfulde madmarked med vintermad, ost, søde sager og varme drikke.",
+    "tip": "Gå tidligt og spis jer gennem markedet; fortsæt bagefter over Millennium Bridge mod St Paul's.",
+    "when": "Man–lør; tjek juleåbning",
+    "url": "https://boroughmarket.org.uk/",
+    "tags": [
+      "food",
+      "market",
+      "gourmet"
+    ]
+  },
+  {
+    "id": "southbank",
+    "name": "Southbank Centre Winter Market",
+    "category": "market",
+    "icon": "🎁",
+    "area": "South Bank",
+    "address": "Queen's Walk, London SE1 8XX",
+    "lat": 51.5058,
+    "lng": -0.1167,
+    "description": "Gratis alpe-inspireret julemarked langs Themsen med glühwein, bratwurst, håndværk og lys.",
+    "tip": "Bedst efter mørkets frembrud. Kombinér med London Eye, National Theatre og en tur langs floden.",
+    "when": "2. nov. 2026 – 4. jan. 2027",
+    "url": "https://www.southbankcentre.co.uk/activity/winter-market/",
+    "tags": [
+      "gluhwein",
+      "river",
+      "food"
+    ]
+  },
+  {
+    "id": "covent-garden",
+    "name": "Covent Garden Christmas",
+    "category": "lights",
+    "icon": "🎄",
+    "area": "Covent Garden",
+    "address": "Covent Garden Piazza, London WC2E 8RF",
+    "lat": 51.5118,
+    "lng": -0.123,
+    "description": "Over 300.000 lys, gigantiske klokker, spejlkugler, 50 ft træ og sne hver time i december.",
+    "tip": "Planlæg besøget mellem 12 og 21 — sneen falder på slaget hver time fra 4. december.",
+    "when": "Fra 12. nov. 2026 · sne 4.–31. dec.",
+    "url": "https://covent-garden.london/covent-garden-christmas-market-2026",
+    "tags": [
+      "snow",
+      "tree",
+      "lights"
+    ]
+  },
+  {
+    "id": "somerset-house",
+    "name": "Skate at Somerset House",
+    "category": "skate",
+    "icon": "⛸️",
+    "area": "Strand",
+    "address": "Somerset House, Strand, London WC2R 1LA",
+    "lat": 51.5113,
+    "lng": -0.117,
+    "description": "Skøjtebane i en storslået gård under juletræ og lys — booket session.",
+    "tip": "Book på forhånd og læg det sammen med Covent Garden og Seven Dials samme eftermiddag.",
+    "when": "11. nov. 2026 – 10. jan. 2027",
+    "url": "https://www.somersethouse.org.uk/skate",
+    "tags": [
+      "ice",
+      "booking",
+      "strand"
+    ]
+  },
+  {
+    "id": "trafalgar",
+    "name": "Trafalgar Square Christmas Tree",
+    "category": "lights",
+    "icon": "🎄",
+    "area": "West End",
+    "address": "Trafalgar Square, London WC2N 5DS",
+    "lat": 51.508,
+    "lng": -0.1281,
+    "description": "Det ikoniske norske juletræ foran National Gallery — Londons mest klassiske julefoto.",
+    "tip": "Se træet efter Covent Garden og fortsæt til Leicester Square, Regent Street og Carnaby Street.",
+    "when": "December",
+    "url": "https://www.visitlondon.com/things-to-do/place/17789-trafalgar-square",
+    "tags": [
+      "tree",
+      "free",
+      "photo"
+    ]
+  },
+  {
+    "id": "regent-carnaby",
+    "name": "Regent Street & Carnaby Street",
+    "category": "lights",
+    "icon": "💡",
+    "area": "Soho / Mayfair",
+    "address": "Regent Street & Carnaby Street, London W1",
+    "lat": 51.5123,
+    "lng": -0.141,
+    "description": "Regent Streets lysende engle og Carnabys farverige 90'er-tema er en obligatorisk julegåtur.",
+    "tip": "Gå ruten: Regent Street → Piccadilly → Carnaby → Soho. Tag den efter kl. 16, når lysene står skarpt.",
+    "when": "Regent 5. nov.–5. jan.; Carnaby fra 4. nov.",
+    "url": "https://www.visitlondon.com/things-to-do/whats-on/christmas/best-christmas-lights-in-london",
+    "tags": [
+      "lights",
+      "soho",
+      "shopping"
+    ]
+  },
+  {
+    "id": "oxford-street",
+    "name": "Oxford Street Christmas Lights",
+    "category": "lights",
+    "icon": "⭐",
+    "area": "West End",
+    "address": "Oxford Street, London W1",
+    "lat": 51.5152,
+    "lng": -0.1416,
+    "description": "Storby-jul med lys over Europas travle shoppinggade og Harry Potter-inspireret butikseventyr.",
+    "tip": "Kombinér med Regent Street og Selfridges; gå helst på hverdagsaften for færre mennesker.",
+    "when": "November–begyndelsen af januar",
+    "url": "https://www.visitlondon.com/things-to-do/place/5042973-oxford-street",
+    "tags": [
+      "lights",
+      "shopping",
+      "west end"
+    ]
+  },
+  {
+    "id": "winter-wonderland",
+    "name": "Hyde Park Winter Wonderland",
+    "category": "skate",
+    "icon": "🎡",
+    "area": "Hyde Park",
+    "address": "Hyde Park, London W2 2UH",
+    "lat": 51.5073,
+    "lng": -0.1657,
+    "description": "Londons store juleunivers med attraktioner, skøjtebane, shows, marked og festlig stemning.",
+    "tip": "Bestil timed entry. Sæt mindst en halv dag af og aftal på forhånd, hvilke attraktioner I vil betale for.",
+    "when": "19. nov. 2026 – 3. jan. 2027",
+    "url": "https://hydeparkwinterwonderland.com/",
+    "tags": [
+      "rides",
+      "ice",
+      "tickets"
+    ]
+  },
+  {
+    "id": "seven-dials",
+    "name": "Seven Dials & Neal's Yard",
+    "category": "lights",
+    "icon": "🕯️",
+    "area": "Covent Garden",
+    "address": "Seven Dials, London WC2H",
+    "lat": 51.5144,
+    "lng": -0.1268,
+    "description": "Små, charmerende gader, gårdrum og butikker med særlig London-julestemning.",
+    "tip": "Perfekt lille omvej mellem Covent Garden og Soho — kig ind i Neal's Yard i dagslys.",
+    "when": "Dagligt",
+    "url": "https://www.sevendials.co.uk/",
+    "tags": [
+      "cozy",
+      "streets",
+      "shopping"
+    ]
+  },
+  {
+    "id": "christmas-kew",
+    "name": "Christmas at Kew",
+    "category": "lights",
+    "icon": "🌟",
+    "area": "Kew",
+    "address": "Royal Botanic Gardens, Kew TW9 3AE",
+    "lat": 51.4788,
+    "lng": -0.295,
+    "description": "Stor lyssti gennem Kew Gardens med installationer, musik og varm kakao — en særlig aftenstur.",
+    "tip": "Det er en udflugt, men en af Londons bedste juleoplevelser. Book en tidsindgang og tag varmt tøj på.",
+    "when": "Udvalgte aftener fra 13. nov. 2026",
+    "url": "https://www.kew.org/kew-gardens/whats-on/christmas-at-kew",
+    "tags": [
+      "light trail",
+      "evening",
+      "booking"
+    ]
+  },
+  {
+    "id": "greenwich",
+    "name": "Greenwich Market & Lantern Parade",
+    "category": "market",
+    "icon": "🏮",
+    "area": "Greenwich",
+    "address": "Greenwich Market, London SE10 9HZ",
+    "lat": 51.4816,
+    "lng": -0.009,
+    "description": "Historisk marked, maritime omgivelser og en hyggelig juleudflugt væk fra centrum.",
+    "tip": "Vælg Greenwich hvis I vil have en roligere dag med marked, Cutty Sark og Old Royal Naval College.",
+    "when": "Marked dagligt; parade 18. nov. 2026",
+    "url": "https://www.greenwichmarket.london/",
+    "tags": [
+      "market",
+      "lanterns",
+      "day trip"
+    ]
+  },
+  {
+    "id": "elizabeth-street",
+    "name": "Elizabeth Street",
+    "category": "lights",
+    "icon": "🌿",
+    "area": "Belgravia",
+    "address": "Elizabeth Street, London SW1W",
+    "lat": 51.4976,
+    "lng": -0.151,
+    "description": "Elegant Belgravia-gade med små butikker, blomsterfacader og ekstra hyggelig juleudsmykning.",
+    "tip": "Gå videre til Belgravia-butikkerne og Horse & Groom samme runde.",
+    "when": "Dagligt",
+    "url": "https://www.visitlondon.com/things-to-do/place/468725-elizabeth-street",
+    "tags": [
+      "belgravia",
+      "shops",
+      "photos"
+    ]
+  },
+  {
+    "id": "new-bond-street",
+    "name": "New Bond Street",
+    "category": "lights",
+    "icon": "✨",
+    "area": "Mayfair",
+    "address": "New Bond Street, London W1S",
+    "lat": 51.5131,
+    "lng": -0.1456,
+    "description": "Luksusbutikker, overdådige vinduer og en af Londons mest elegante julegader.",
+    "tip": "Se gaden efter mørkets frembrud og fortsæt til Burlington Arcade og Fortnum & Mason.",
+    "when": "November–januar",
+    "url": "https://www.visitlondon.com/things-to-do/place/2833-new-bond-street",
+    "tags": [
+      "luxury",
+      "lights",
+      "shopping"
+    ]
+  },
+  {
+    "id": "burlington-arcade",
+    "name": "Burlington Arcade",
+    "category": "lights",
+    "icon": "🎀",
+    "area": "Mayfair",
+    "address": "51 Piccadilly, London W1J 0QJ",
+    "lat": 51.5084,
+    "lng": -0.1412,
+    "description": "Historisk overdækket shoppingarkade med juleguirlander og klassisk Mayfair-stemning.",
+    "tip": "En kort, smuk passage mellem Piccadilly og Bond Street — bedst sammen med Fortnum.",
+    "when": "Dagligt",
+    "url": "https://www.burlingtonarcade.com/",
+    "tags": [
+      "arcade",
+      "luxury",
+      "garlands"
+    ]
+  },
+  {
+    "id": "selfridges",
+    "name": "Selfridges Christmas",
+    "category": "lights",
+    "icon": "🎁",
+    "area": "Oxford Street",
+    "address": "400 Oxford Street, London W1A 1AB",
+    "lat": 51.5146,
+    "lng": -0.1524,
+    "description": "Ikoniske julevinduer, stormagasin og gaveunivers på Oxford Street.",
+    "tip": "Start her og gå mod New Bond Street og Regent Street.",
+    "when": "Dagligt",
+    "url": "https://www.selfridges.com/GB/en/features/christmas/",
+    "tags": [
+      "windows",
+      "shopping",
+      "gifts"
+    ]
+  },
+  {
+    "id": "churchill-arms",
+    "name": "The Churchill Arms",
+    "category": "food",
+    "icon": "🍺",
+    "area": "Kensington",
+    "address": "119 Kensington Church Street, London W8 7LN",
+    "lat": 51.5057,
+    "lng": -0.1929,
+    "description": "Historisk pub, berømt for ekstrem blomsterudsmykning om sommeren og overdådig juledekoration om vinteren.",
+    "tip": "Book/spis tidligt — den er populær. Kombinér med South Kensington eller Kensington Gardens.",
+    "when": "Dagligt",
+    "url": "https://www.churchillarmskensington.co.uk/",
+    "tags": [
+      "pub",
+      "kensington",
+      "decorations"
+    ]
+  },
+  {
+    "id": "gordons-wine-bar",
+    "name": "Gordon’s Wine Bar",
+    "category": "food",
+    "icon": "🍷",
+    "area": "Charing Cross",
+    "address": "47 Villiers Street, London WC2N 6NE",
+    "lat": 51.5087,
+    "lng": -0.1243,
+    "description": "Londons ældste wine bar, med stearinlys, kælderstemning og ost/vin tæt på Embankment.",
+    "tip": "Perfekt mørk og hyggelig pause efter Trafalgar Square eller Covent Garden.",
+    "when": "Dagligt",
+    "url": "https://www.gordonswinebar.com/",
+    "tags": [
+      "wine",
+      "candlelight",
+      "cellar"
+    ]
+  },
+  {
+    "id": "tattu-london",
+    "name": "Tattu London",
+    "category": "food",
+    "icon": "🥢",
+    "area": "The City",
+    "address": "The Now Building, 22 Worship Street, London EC2A 2AJ",
+    "lat": 51.524,
+    "lng": -0.084,
+    "description": "Stemningsfuld restaurant med dramatisk interiør og moderne asiatisk menu tæt på basen.",
+    "tip": "Book bord hvis den skal indgå i juleprogrammet.",
+    "when": "Aften",
+    "url": "https://tattu.co.uk/locations/tattu-london/",
+    "tags": [
+      "restaurant",
+      "dinner",
+      "city"
+    ]
+  },
+  {
+    "id": "st-katharines-dock",
+    "name": "St Katharine Docks",
+    "category": "lights",
+    "icon": "⚓",
+    "area": "Tower Bridge",
+    "address": "St Katharine Docks, London E1W 1LA",
+    "lat": 51.5071,
+    "lng": -0.0717,
+    "description": "Lille havnekvarter med både, lys, restauranter og roligere juleatmosfære ved Tower Bridge.",
+    "tip": "Gå dertil fra Leadenhall via Tower of London og kom tilbage langs floden.",
+    "when": "Aften",
+    "url": "https://www.skdocks.co.uk/",
+    "tags": [
+      "docks",
+      "river",
+      "walk"
+    ]
+  },
+  {
+    "id": "royal-exchange",
+    "name": "The Royal Exchange & Fortnum’s Bar",
+    "category": "food",
+    "icon": "🏛️",
+    "area": "City of London",
+    "address": "The Royal Exchange, London EC3V 3LR",
+    "lat": 51.5137,
+    "lng": -0.0834,
+    "description": "Storslået historisk bygning over for Bank med luksusbutikker og Fortnum & Mason-restaurant.",
+    "tip": "Kombinér med Leadenhall Market og en drink i City.",
+    "when": "Dagligt",
+    "url": "https://www.theroyalexchange.london/",
+    "tags": [
+      "city",
+      "fortnums",
+      "architecture"
+    ]
+  },
+  {
+    "id": "outernet-london",
+    "name": "Outernet London",
+    "category": "lights",
+    "icon": "🌌",
+    "area": "Tottenham Court Road",
+    "address": "Charing Cross Road, London WC2H 8LH",
+    "lat": 51.5165,
+    "lng": -0.1295,
+    "description": "Gratis, gigantiske digitale kunstoplevelser på skærmene ved Tottenham Court Road.",
+    "tip": "God regnvejrsoplevelse på vej mellem Soho, Covent Garden og Oxford Street.",
+    "when": "Dagligt",
+    "url": "https://www.outernet.live/",
+    "tags": [
+      "digital art",
+      "free",
+      "soho"
+    ]
+  },
+  {
+    "id": "cable-street",
+    "name": "Cable Street murals",
+    "category": "sight",
+    "icon": "🎨",
+    "area": "Whitechapel",
+    "address": "Cable Street, London E1",
+    "lat": 51.5127,
+    "lng": -0.0608,
+    "description": "Farverig lokalhistorie og mural-kunst i East London — et alternativ til de klassiske julegader.",
+    "tip": "Kombinér med St Katharine Docks eller Spitalfields på en østlig gåtur.",
+    "when": "Dagligt",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Cable_Street",
+    "tags": [
+      "street art",
+      "east london",
+      "walk"
+    ]
+  },
+  {
+    "id": "seven-stars",
+    "name": "The Seven Stars",
+    "category": "food",
+    "icon": "🍺",
+    "area": "Holborn",
+    "address": "1 Carey Street, London WC2A 2JB",
+    "lat": 51.515,
+    "lng": -0.1132,
+    "description": "Lille historisk pub med masser af karakter i en stille sidegade ved Royal Courts of Justice.",
+    "tip": "En hyggelig pub-afstikker mellem Somerset House og St Etheldreda’s.",
+    "when": "Dagligt",
+    "url": "https://www.thesevenstarslondon.com/",
+    "tags": [
+      "pub",
+      "holborn",
+      "historic"
+    ]
+  },
+  {
+    "id": "hop-and-grapes",
+    "name": "The Hop & Grapes",
+    "category": "food",
+    "icon": "🍺",
+    "area": "Aldgate",
+    "address": "14 South Place, London EC2M 2RB",
+    "lat": 51.5156,
+    "lng": -0.0813,
+    "description": "Traditionel pub tæt på basen og Liverpool Street — oplagt til en lokal pint efter Spitalfields.",
+    "tip": "Brug den som afslutning på ruten Leadenhall → Spitalfields → Aldgate.",
+    "when": "Dagligt",
+    "url": "",
+    "tags": [
+      "pub",
+      "city",
+      "local"
+    ]
+  },
+  {
+    "id": "chiltern-street",
+    "name": "Chiltern Street",
+    "category": "lights",
+    "icon": "🛍️",
+    "area": "Marylebone",
+    "address": "Chiltern Street, London W1U",
+    "lat": 51.519,
+    "lng": -0.153,
+    "description": "Rolig, elegant Marylebone-gade med uafhængige butikker, caféer og fin juleatmosfære.",
+    "tip": "Et mere afslappet alternativ til Oxford Street.",
+    "when": "Dagligt",
+    "url": "https://www.visitlondon.com/things-to-do/place/5042580-chiltern-street",
+    "tags": [
+      "marylebone",
+      "shops",
+      "cozy"
+    ]
+  },
+  {
+    "id": "anchor-bankside",
+    "name": "The Anchor Bankside",
+    "category": "food",
+    "icon": "🍺",
+    "area": "Bankside",
+    "address": "34 Park Street, London SE1 9EF",
+    "lat": 51.507,
+    "lng": -0.1015,
+    "description": "Historisk pub ved Shakespeare’s Globe med terrasse og udsigt til Themsen.",
+    "tip": "Gåtur fra Borough Market langs floden — book bord i travle juledage.",
+    "when": "Dagligt",
+    "url": "https://www.greeneking.co.uk/pubs/greater-london/anchor-bankside",
+    "tags": [
+      "pub",
+      "thames",
+      "globe"
+    ]
+  },
+  {
+    "id": "leake-street-arches",
+    "name": "Leake Street Arches",
+    "category": "sight",
+    "icon": "🎨",
+    "area": "Waterloo",
+    "address": "Leake Street, London SE1 7NN",
+    "lat": 51.499,
+    "lng": -0.1125,
+    "description": "Graffiti-tunnel under Waterloo Station med konstant skiftende street art.",
+    "tip": "Gratis og tør oplevelse på vej til eller fra Southbank.",
+    "when": "Dagligt",
+    "url": "https://www.leakestreetarches.london/",
+    "tags": [
+      "street art",
+      "waterloo",
+      "free"
+    ]
+  },
+  {
+    "id": "olde-wine-shades",
+    "name": "The Olde Wine Shades",
+    "category": "food",
+    "icon": "🍷",
+    "area": "City of London",
+    "address": "6 Martin Lane, Cannon Street, London EC4R 0DP",
+    "lat": 51.510881,
+    "lng": -0.088038,
+    "description": "Lille historisk wine bar/pub tæt på Monument og floden.",
+    "tip": "Brug Apple Maps-linket fra noterne til navigation; oplagt før eller efter Leadenhall.",
+    "when": "Dagligt",
+    "url": "https://maps.apple.com/place?address=6%20Martin%20Lane,%20Cannon%20Street,%20London,%20EC4R%200DP,%20England&coordinate=51.510881,-0.088038&name=The%20Olde%20Wine%20Shades",
+    "tags": [
+      "wine",
+      "city",
+      "historic"
+    ]
+  },
+  {
+    "id": "horse-and-groom",
+    "name": "The Horse & Groom",
+    "category": "food",
+    "icon": "🍺",
+    "area": "Belgravia",
+    "address": "39 Groom Place, London SW1X 7BA",
+    "lat": 51.4985,
+    "lng": -0.1572,
+    "description": "Klassisk Belgravia-pub i en stille, charmerende passage.",
+    "tip": "Kombinér med Elizabeth Street og Belgravia julelys.",
+    "when": "Dagligt",
+    "url": "",
+    "tags": [
+      "pub",
+      "belgravia",
+      "cozy"
+    ]
+  },
+  {
+    "id": "tigermilk",
+    "name": "Tigermilk London",
+    "category": "food",
+    "icon": "🍽️",
+    "area": "London",
+    "address": "London — tjek den aktuelle adresse ved booking",
+    "lat": 51.515,
+    "lng": -0.12,
+    "description": "Restaurantforslag fra jeres noter — skal verificeres nærmere før booking.",
+    "tip": "Jeg har markeret den som researchpunkt, indtil den præcise London-adresse er bekræftet.",
+    "when": "Tjek før besøg",
+    "url": "",
+    "tags": [
+      "restaurant",
+      "research"
+    ]
+  },
+  {
+    "id": "natural-history-museum",
+    "name": "Natural History Museum · Earth Hall",
+    "category": "sight",
+    "icon": "🌍",
+    "area": "South Kensington",
+    "address": "Cromwell Road, London SW7 5BD",
+    "lat": 51.4967,
+    "lng": -0.1764,
+    "description": "Imponerende indgang med rulletrappe gennem den store metalliske globe i Earth Hall.",
+    "tip": "Gå ikke kun efter julelys — selve ankomsten er oplevelsen. Kombinér med South Kensington-museerne.",
+    "when": "Dagligt",
+    "url": "https://www.nhm.ac.uk/visit.html",
+    "tags": [
+      "museum",
+      "earth hall",
+      "free"
+    ]
+  },
+  {
+    "id": "south-kensington",
+    "name": "South Kensington museums & restaurants",
+    "category": "food",
+    "icon": "🏛️",
+    "area": "South Kensington",
+    "address": "Exhibition Road, London SW7",
+    "lat": 51.4945,
+    "lng": -0.1744,
+    "description": "Museer, restauranter og klassisk London-arkitektur — fra noterne og Alady in London-guiden.",
+    "tip": "God regnvejrsdag: Natural History Museum, V&A og en restaurant i området.",
+    "when": "Dagligt",
+    "url": "https://www.aladyinlondon.com/2013/04/south-kensington-restaurants-museums.html",
+    "tags": [
+      "museum",
+      "restaurants",
+      "guide"
+    ]
+  },
+  {
+    "id": "fortnum-mason",
+    "name": "Fortnum & Mason",
+    "category": "lights",
+    "icon": "🎁",
+    "area": "Piccadilly",
+    "address": "181 Piccadilly, London W1A 1ER",
+    "lat": 51.5082,
+    "lng": -0.1407,
+    "description": "Klassisk London-jul med vinduer, hampers, te, delikatesser og overdådig dekoration.",
+    "tip": "Sæt god tid af til stueetagen og julevinduerne.",
+    "when": "Dagligt",
+    "url": "https://www.fortnumandmason.com/",
+    "tags": [
+      "department store",
+      "tea",
+      "gifts"
+    ]
+  },
+  {
+    "id": "mercato-mayfair",
+    "name": "Christmas by Mercato Mayfair",
+    "category": "food",
+    "icon": "🍫",
+    "area": "Mayfair",
+    "address": "St Mark’s Church, North Audley Street, London W1K 6ZA",
+    "lat": 51.5121,
+    "lng": -0.1537,
+    "description": "Madmarked i en tidligere kirke med vinterdrinks og festlig Mayfair-stemning.",
+    "tip": "Book eller kom tidligt — særligt godt som varm pause fra shopping.",
+    "when": "Julesæson — tjek 2026",
+    "url": "https://mercatometropolitano.com/mercato-mayfair/",
+    "tags": [
+      "food",
+      "market",
+      "mayfair"
+    ]
+  },
+  {
+    "id": "st-pancras-tree",
+    "name": "St Pancras International Christmas tree",
+    "category": "lights",
+    "icon": "🎄",
+    "area": "King’s Cross",
+    "address": "Euston Road, London N1C 4QP",
+    "lat": 51.5319,
+    "lng": -0.126,
+    "description": "Grand station med årligt tematisk juletræ og flot arkitektur.",
+    "tip": "Kombinér med Coal Drops Yard og en tur langs Regent’s Canal.",
+    "when": "December",
+    "url": "https://stpancras.com/",
+    "tags": [
+      "tree",
+      "station",
+      "photo"
+    ]
+  },
+  {
+    "id": "harrods",
+    "name": "Harrods Christmas windows",
+    "category": "lights",
+    "icon": "✨",
+    "area": "Knightsbridge",
+    "address": "87–135 Brompton Road, London SW1X 7XL",
+    "lat": 51.4994,
+    "lng": -0.1633,
+    "description": "Luksusvarehus med ikoniske julevinduer og dekorationer på tværs af etagerne.",
+    "tip": "Kombinér med Elizabeth Street/Belgravia eller Hyde Park.",
+    "when": "Dagligt",
+    "url": "https://www.harrods.com/en-gb/christmas",
+    "tags": [
+      "windows",
+      "shopping",
+      "knightsbridge"
+    ]
+  },
+  {
+    "id": "miracle-henrietta",
+    "name": "Miracle at Henrietta",
+    "category": "food",
+    "icon": "🍸",
+    "area": "Covent Garden",
+    "address": "Henrietta Street, London WC2E 8QH",
+    "lat": 51.5122,
+    "lng": -0.1234,
+    "description": "Kitsch jule-pop-up bar med festlige cocktails ved Covent Garden.",
+    "tip": "Tjek om pop-up’en er åben i den aktuelle sæson før planlægning.",
+    "when": "Tjek 2026",
+    "url": "",
+    "tags": [
+      "cocktails",
+      "popup",
+      "covent garden"
+    ]
+  },
+  {
+    "id": "chelsea-winter-village",
+    "name": "Chelsea Winter Village & illuminations",
+    "category": "lights",
+    "icon": "❄️",
+    "area": "Chelsea",
+    "address": "Duke of York Square, London SW3 4LY",
+    "lat": 51.4928,
+    "lng": -0.1594,
+    "description": "Chelsea-jul med lys, shopping og vinterstemning omkring Duke of York Square.",
+    "tip": "Kombinér med Harrods eller Elizabeth Street. Tjek årets program.",
+    "when": "Tjek 2026",
+    "url": "https://www.dukeofyorksquare.com/",
+    "tags": [
+      "chelsea",
+      "lights",
+      "shopping"
+    ]
+  },
+  {
+    "id": "st-etheldredas",
+    "name": "St Etheldreda’s Church crypt",
+    "category": "sight",
+    "icon": "🕯️",
+    "area": "Holborn",
+    "address": "14 Ely Place, London EC1N 6RY",
+    "lat": 51.5181,
+    "lng": -0.1085,
+    "description": "Stille, stemningsfuld middelalderkirke og krypt med sten, træbjælker og levende lys.",
+    "tip": "En særlig mørk og atmosfærisk afstikker fra Holborn — vis hensyn, da det er et kirkerum.",
+    "when": "Tjek åbningstider",
+    "url": "https://www.stetheldreda.com/",
+    "tags": [
+      "church",
+      "crypt",
+      "candlelight"
+    ]
+  }
 ]
