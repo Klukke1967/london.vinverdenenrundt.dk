@@ -832,5 +832,328 @@
       "crypt",
       "candlelight"
     ]
+  },
+  {
+    "id": "brick-lane-vintage",
+    "name": "Brick Lane Vintage Market",
+    "category": "vintage",
+    "icon": "🧥",
+    "area": "Brick Lane",
+    "address": "F Block, 85 Brick Lane, London E1 6QL",
+    "lat": 51.5215,
+    "lng": -0.0717,
+    "description": "Underjordisk vintage-marked med over 100 forhandlere — fra 1920’erne til Y2K, tøj, accessories og statement pieces.",
+    "tip": "En af de stærkeste tilføjelser til Spitalfields-ruten. Gå hele etagen igennem før køb.",
+    "when": "Man–fre 11–18:30; lør 11–18; søn 10–18",
+    "url": "https://www.trumanbrewery.com/web/markets.pl",
+    "tags": [
+      "vintage",
+      "market",
+      "brick lane"
+    ]
+  },
+  {
+    "id": "atika-vintage",
+    "name": "ATIKA Vintage",
+    "category": "vintage",
+    "icon": "🧥",
+    "area": "Shoreditch",
+    "address": "55–59 Hanbury Street, London E1 5JP",
+    "lat": 51.5225,
+    "lng": -0.071,
+    "description": "Stor warehouse-butik med over 20.000 vintage-items, især 90’er, Y2K, denim og streetwear.",
+    "tip": "Ligger perfekt mellem Brick Lane Vintage Market og Rough Trade East.",
+    "when": "Man–lør 11–19; søn 12–18",
+    "url": "https://atikalondon.com/",
+    "tags": [
+      "vintage",
+      "y2k",
+      "streetwear"
+    ]
+  },
+  {
+    "id": "rokit-brick-lane",
+    "name": "Rokit Vintage Brick Lane",
+    "category": "vintage",
+    "icon": "🧥",
+    "area": "Brick Lane",
+    "address": "101 Brick Lane, London E1 6SE",
+    "lat": 51.523,
+    "lng": -0.071,
+    "description": "London-vintageklassiker med denim, workwear, 90’er og genbrugte statement-items.",
+    "tip": "Sammenlign med ATIKA og Brick Lane Vintage Market — alt ligger i samme gåområde.",
+    "when": "Dagligt",
+    "url": "https://rokit.co.uk/",
+    "tags": [
+      "vintage",
+      "denim",
+      "brick lane"
+    ]
+  },
+  {
+    "id": "house-of-vintage",
+    "name": "House of Vintage Shoreditch",
+    "category": "vintage",
+    "icon": "🧥",
+    "area": "Shoreditch",
+    "address": "4 Cheshire Street, London E2 6EH",
+    "lat": 51.5235,
+    "lng": -0.0719,
+    "description": "Kurateret vintage med stærke fund fra 1920’erne til 1990’erne — mere boutique end marked.",
+    "tip": "God til de særlige fund, hvis I vil have kvalitet frem for store mængder.",
+    "when": "Tjek åbningstider",
+    "url": "https://www.houseofvintageuk.com/",
+    "tags": [
+      "vintage",
+      "designer",
+      "shoreditch"
+    ]
+  },
+  {
+    "id": "nordic-poetry",
+    "name": "Nordic Poetry",
+    "category": "vintage",
+    "icon": "🧥",
+    "area": "Bethnal Green",
+    "address": "141 Bethnal Green Road, London E2 7DG",
+    "lat": 51.5241,
+    "lng": -0.0718,
+    "description": "Kurateret designer-vintage med bl.a. McQueen, Givenchy, Moschino og klassisk 70’er–90’er mode.",
+    "tip": "Ligger tæt på Flashback Shoreditch — oplagt kombination for både mode og vinyl.",
+    "when": "Tjek åbningstider",
+    "url": "https://nordicpoetry.co.uk/",
+    "tags": [
+      "vintage",
+      "designer",
+      "bethnal green"
+    ]
+  },
+  {
+    "id": "beyond-retro-soho",
+    "name": "Beyond Retro Soho",
+    "category": "vintage",
+    "icon": "🧥",
+    "area": "Soho",
+    "address": "19–21 Argyll Street, London W1F 7TP",
+    "lat": 51.515,
+    "lng": -0.1413,
+    "description": "Stor vintagebutik tæt på Oxford Circus med tusindvis af items fra 60’erne til 00’erne.",
+    "tip": "Tag den sammen med Oxford Street, New Bond Street og Soho-vinylruten.",
+    "when": "Dagligt",
+    "url": "https://www.beyondretro.com/",
+    "tags": [
+      "vintage",
+      "soho",
+      "fashion"
+    ]
+  },
+  {
+    "id": "reign-vintage",
+    "name": "Reign Vintage",
+    "category": "vintage",
+    "icon": "🧥",
+    "area": "Soho",
+    "address": "Berwick Street, London W1F",
+    "lat": 51.5132,
+    "lng": -0.135,
+    "description": "Velkurateret designer-vintage fra 1940’erne til 1980’erne med europæiske fund.",
+    "tip": "Ligger i den bedste kombination med Sister Ray, Reckless og Soho.",
+    "when": "Dagligt",
+    "url": "https://reignvintage.com/",
+    "tags": [
+      "vintage",
+      "designer",
+      "berwick street"
+    ]
+  },
+  {
+    "id": "camden-vintage",
+    "name": "Camden Market vintage",
+    "category": "vintage",
+    "icon": "🧥",
+    "area": "Camden",
+    "address": "Camden Lock Place, London NW1 8AF",
+    "lat": 51.5416,
+    "lng": -0.1467,
+    "description": "Stor blanding af vintage, second-hand, designere og alternative butikker i Camden Market.",
+    "tip": "Vælg Camden som en særskilt halvdag, ikke som et hurtigt stop fra City.",
+    "when": "Dagligt",
+    "url": "https://www.camdenmarket.com/",
+    "tags": [
+      "vintage",
+      "market",
+      "camden"
+    ]
+  },
+  {
+    "id": "rough-trade-east",
+    "name": "Rough Trade East",
+    "category": "vinyl",
+    "icon": "💿",
+    "area": "Brick Lane",
+    "address": "Old Truman Brewery, 91 Brick Lane, London E1 6QL",
+    "lat": 51.5214,
+    "lng": -0.0714,
+    "description": "Flagship-pladebutik med bredt udvalg, café og scene for in-store koncerter og signings.",
+    "tip": "Den naturlige LP-ankerbutik på Brick Lane-ruten. Tjek eventkalenderen.",
+    "when": "Dagligt",
+    "url": "https://www.roughtrade.com/en-gb/stores/rough-trade-east",
+    "tags": [
+      "vinyl",
+      "indie",
+      "live music"
+    ]
+  },
+  {
+    "id": "flashback-shoreditch",
+    "name": "Flashback Records Shoreditch",
+    "category": "vinyl",
+    "icon": "💿",
+    "area": "Shoreditch",
+    "address": "131 Bethnal Green Road, London E2 7DG",
+    "lat": 51.5244,
+    "lng": -0.0714,
+    "description": "To etager med nyt og brugt vinyl samt en dedikeret soul-, jazz- og reggae-kælder.",
+    "tip": "Kombinér med Nordic Poetry — de ligger næsten over for hinanden.",
+    "when": "Tjek åbningstider",
+    "url": "https://flashback.co.uk/pages/flashback-stores",
+    "tags": [
+      "vinyl",
+      "used records",
+      "soul"
+    ]
+  },
+  {
+    "id": "sounds-universe",
+    "name": "Sounds of the Universe",
+    "category": "vinyl",
+    "icon": "💿",
+    "area": "Soho",
+    "address": "7 Broadwick Street, London W1F 0DA",
+    "lat": 51.5133,
+    "lng": -0.1345,
+    "description": "Soho-institution for reggae, dubstep, house, disco, funk, soul, latin og global beats.",
+    "tip": "Et af de mest interessante specialstop for dybe LP-fund — ikke kun mainstream.",
+    "when": "Tjek åbningstider",
+    "url": "https://soundsoftheuniverse.com/info",
+    "tags": [
+      "vinyl",
+      "soul",
+      "reggae"
+    ]
+  },
+  {
+    "id": "phonica",
+    "name": "Phonica Records",
+    "category": "vinyl",
+    "icon": "💿",
+    "area": "Soho",
+    "address": "51 Poland Street, London W1F 7LZ",
+    "lat": 51.5146,
+    "lng": -0.1373,
+    "description": "Specialist i dance, techno, ambient, electro, dubstep og club music; også udstyr og vinylpleje.",
+    "tip": "Gå hertil hvis I vil finde noget mere elektronisk og moderne.",
+    "when": "Tjek åbningstider",
+    "url": "https://www.phonicarecords.com/",
+    "tags": [
+      "vinyl",
+      "electronic",
+      "soho"
+    ]
+  },
+  {
+    "id": "sister-ray",
+    "name": "Sister Ray",
+    "category": "vinyl",
+    "icon": "💿",
+    "area": "Soho",
+    "address": "75 Berwick Street, London W1F 8TG",
+    "lat": 51.5133,
+    "lng": -0.1358,
+    "description": "Berwick Street-stalwart med ny vinyl, second-hand, rock, pop, jazz og klassikere.",
+    "tip": "Sæt god tid af — kælderen er den interessante del.",
+    "when": "Dagligt",
+    "url": "https://sisterray.co.uk/",
+    "tags": [
+      "vinyl",
+      "rock",
+      "second-hand"
+    ]
+  },
+  {
+    "id": "reckless-records",
+    "name": "Reckless Records",
+    "category": "vinyl",
+    "icon": "💿",
+    "area": "Soho",
+    "address": "30 Berwick Street, London W1F 8RH",
+    "lat": 51.5134,
+    "lng": -0.1355,
+    "description": "Soho-klassiker siden 1984 med brugt rock, soul, reggae og gode bargain bins.",
+    "tip": "Det bedste sted i ruten til jagten på billige brugte LP’er.",
+    "when": "Tjek åbningstider",
+    "url": "https://www.reckless.co.uk/",
+    "tags": [
+      "vinyl",
+      "used records",
+      "rock"
+    ]
+  },
+  {
+    "id": "rough-trade-denmark",
+    "name": "Rough Trade Denmark Street",
+    "category": "vinyl",
+    "icon": "💿",
+    "area": "Seven Dials",
+    "address": "24 Denmark Street, London WC2H 8NL",
+    "lat": 51.5162,
+    "lng": -0.129,
+    "description": "Rough Trade-butik i Londons historiske musikkvarter med nye udgivelser og events.",
+    "tip": "Kombinér med Seven Dials, Neal’s Yard og Covent Garden.",
+    "when": "Dagligt",
+    "url": "https://www.roughtrade.com/en-gb/stores/rough-trade-denmark-street",
+    "tags": [
+      "vinyl",
+      "music",
+      "denmark street"
+    ]
+  },
+  {
+    "id": "flashback-islington",
+    "name": "Flashback Records Islington",
+    "category": "vinyl",
+    "icon": "💿",
+    "area": "Islington",
+    "address": "50 Essex Road, London N1 8LR",
+    "lat": 51.5405,
+    "lng": -0.1029,
+    "description": "Original Flashback-butik med fokus på nyt og brugt vinyl, samlerfund og bytte/køb.",
+    "tip": "Længere fra basen, men værd at vælge som særskilt crate-digging-tur.",
+    "when": "Tjek åbningstider",
+    "url": "https://flashback.co.uk/pages/flashback-stores",
+    "tags": [
+      "vinyl",
+      "used records",
+      "islington"
+    ]
+  },
+  {
+    "id": "hmv-oxford",
+    "name": "HMV Oxford Street",
+    "category": "vinyl",
+    "icon": "💿",
+    "area": "Oxford Street",
+    "address": "150 Oxford Street, London W1D 1ND",
+    "lat": 51.5155,
+    "lng": -0.139,
+    "description": "Stor mainstream LP-afdeling med nye udgivelser, genudgivelser og box sets.",
+    "tip": "Godt stop hvis I leder efter bestemte nye titler frem for rare second-hand fund.",
+    "when": "Dagligt",
+    "url": "https://hmv.com/",
+    "tags": [
+      "vinyl",
+      "new releases",
+      "oxford street"
+    ]
   }
 ]
