@@ -1196,25 +1196,6 @@
     ]
   },
   {
-    "id": "old-nuns-head",
-    "name": "The Old Nun's Head",
-    "category": "pub",
-    "icon": "🍺",
-    "area": "Nunhead",
-    "address": "15 Nunhead Green, London SE15 3QQ",
-    "lat": 51.4592,
-    "lng": -0.0539,
-    "description": "Prisvindende, queer-drevet lokalpub med pizza, events, quiz og søndagsroast.",
-    "tip": "En destination i Zone 2 — ikke en spontan afstikker fra centrum.",
-    "when": "Tjek åbningstider før besøg",
-    "url": "https://theoldnunshead.co.uk/",
-    "tags": [
-      "historic",
-      "nunhead",
-      "events"
-    ]
-  },
-  {
     "id": "coach-horses-soho",
     "name": "Coach & Horses",
     "category": "pub",
@@ -1250,25 +1231,6 @@
       "east end",
       "brick lane",
       "real ale"
-    ]
-  },
-  {
-    "id": "army-navy",
-    "name": "The Army & Navy",
-    "category": "pub",
-    "icon": "🍺",
-    "area": "Stoke Newington",
-    "address": "1–3 Matthias Road, Stoke Newington, London N16 8NN",
-    "lat": 51.5517,
-    "lng": -0.0798,
-    "description": "Klassisk 1930’er-pub med stor beer garden og stærk lokal stemning.",
-    "tip": "Langt fra basen; vælg den kun som særskilt pubudflugt.",
-    "when": "Tjek åbningstider før besøg",
-    "url": "https://camra.org.uk/pubs/army-navy-stoke-newington-125025",
-    "tags": [
-      "historic",
-      "stoke newington",
-      "beer garden"
     ]
   },
   {
@@ -1329,25 +1291,6 @@
     ]
   },
   {
-    "id": "prospect-of-whitby",
-    "name": "The Prospect of Whitby",
-    "category": "pub",
-    "icon": "🍺",
-    "area": "Wapping",
-    "address": "57 Wapping Wall, Wapping, London E1W 3SH",
-    "lat": 51.504,
-    "lng": -0.056,
-    "description": "Historisk riverside tavern fra 1520 med Thames-udsigt, terrasse og originalt stengulv.",
-    "tip": "En særlig østlig flodudflugt — kombiner med St Katharine Docks.",
-    "when": "Tjek åbningstider før besøg",
-    "url": "https://www.greeneking.co.uk/pubs/greater-london/prospect-of-whitby",
-    "tags": [
-      "riverside",
-      "wapping",
-      "historic"
-    ]
-  },
-  {
     "id": "george-inn",
     "name": "The George Inn",
     "category": "pub",
@@ -1364,25 +1307,6 @@
       "historic",
       "national trust",
       "southwark"
-    ]
-  },
-  {
-    "id": "mayflower-rotherhithe",
-    "name": "The Mayflower",
-    "category": "pub",
-    "icon": "🍺",
-    "area": "Rotherhithe",
-    "address": "117 Rotherhithe Street, London SE16 4NF",
-    "lat": 51.5018,
-    "lng": -0.0536,
-    "description": "Lyslevende riverside-pub med jetty, åben ild og Mayflower-historie.",
-    "tip": "Vælg den på en Thames-udflugt, ikke sammen med West End.",
-    "when": "Tjek åbningstider før besøg",
-    "url": "https://mayflowerpub.co.uk/",
-    "tags": [
-      "riverside",
-      "rotherhithe",
-      "historic"
     ]
   },
   {
@@ -1421,25 +1345,6 @@
       "historic",
       "art nouveau",
       "blackfriars"
-    ]
-  },
-  {
-    "id": "spaniards-inn",
-    "name": "The Spaniards Inn",
-    "category": "pub",
-    "icon": "🍺",
-    "area": "Hampstead",
-    "address": "Spaniards Road, Hampstead, London NW3 7JJ",
-    "lat": 51.57,
-    "lng": -0.179,
-    "description": "Grade II-pub fra 1585 ved Hampstead Heath med åben ild, have og Dickens/Keats-historie.",
-    "tip": "En hel udflugt til Hampstead Heath — langt fra jeres base, men meget stemningsfuld.",
-    "when": "Tjek åbningstider før besøg",
-    "url": "https://www.thespaniardshampstead.co.uk/",
-    "tags": [
-      "historic",
-      "hampstead",
-      "heath"
     ]
   }
 ]
