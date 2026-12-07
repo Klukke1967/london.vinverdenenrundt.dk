@@ -381,7 +381,7 @@
   {
     "id": "churchill-arms",
     "name": "The Churchill Arms",
-    "category": "food",
+    "category": "pub",
     "icon": "🍺",
     "area": "Kensington",
     "address": "119 Kensington Church Street, London W8 7LN",
@@ -400,7 +400,7 @@
   {
     "id": "gordons-wine-bar",
     "name": "Gordon’s Wine Bar",
-    "category": "food",
+    "category": "pub",
     "icon": "🍷",
     "area": "Charing Cross",
     "address": "47 Villiers Street, London WC2N 6NE",
@@ -514,7 +514,7 @@
   {
     "id": "seven-stars",
     "name": "The Seven Stars",
-    "category": "food",
+    "category": "pub",
     "icon": "🍺",
     "area": "Holborn",
     "address": "1 Carey Street, London WC2A 2JB",
@@ -533,7 +533,7 @@
   {
     "id": "hop-and-grapes",
     "name": "The Hop & Grapes",
-    "category": "food",
+    "category": "pub",
     "icon": "🍺",
     "area": "Aldgate",
     "address": "14 South Place, London EC2M 2RB",
@@ -571,7 +571,7 @@
   {
     "id": "anchor-bankside",
     "name": "The Anchor Bankside",
-    "category": "food",
+    "category": "pub",
     "icon": "🍺",
     "area": "Bankside",
     "address": "34 Park Street, London SE1 9EF",
@@ -609,7 +609,7 @@
   {
     "id": "olde-wine-shades",
     "name": "The Olde Wine Shades",
-    "category": "food",
+    "category": "pub",
     "icon": "🍷",
     "area": "City of London",
     "address": "6 Martin Lane, Cannon Street, London EC4R 0DP",
@@ -628,7 +628,7 @@
   {
     "id": "horse-and-groom",
     "name": "The Horse & Groom",
-    "category": "food",
+    "category": "pub",
     "icon": "🍺",
     "area": "Belgravia",
     "address": "39 Groom Place, London SW1X 7BA",
@@ -1154,6 +1154,26 @@
       "vinyl",
       "new releases",
       "oxford street"
+    ]
+  },
+  {
+    "id": "gaucho-covent-garden",
+    "name": "Gaucho Covent Garden",
+    "category": "food",
+    "icon": "🥩",
+    "area": "Covent Garden",
+    "address": "8–9 James Street, Covent Garden, London WC2E 8BT",
+    "lat": 51.5125,
+    "lng": -0.1246,
+    "description": "Jeres bookede middag fredag 11. december på Gaucho Covent Garden — steakhouse midt i julelyset ved Covent Garden.",
+    "tip": "Booket bord fredag 11. december. Kombinér med Covent Garden, Neal’s Yard, Seven Dials og Miracle at Henrietta.",
+    "when": "Fredag 11. december 2026 · bord booket",
+    "url": "https://gauchorestaurants.com/restaurants/london-covent-garden",
+    "tags": [
+      "booking",
+      "dinner",
+      "covent garden",
+      "steak"
     ]
   }
 ]
