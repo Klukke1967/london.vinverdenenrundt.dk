@@ -1175,5 +1175,271 @@
       "covent garden",
       "steak"
     ]
+  },
+  {
+    "id": "shakespeares-head",
+    "name": "Shakespeare's Head",
+    "category": "pub",
+    "icon": "🍺",
+    "area": "Soho",
+    "address": "29 Great Marlborough Street, Soho, London W1F 7HZ",
+    "lat": 51.5137,
+    "lng": -0.1383,
+    "description": "Historisk pub tæt på Carnaby Street, med Shakespeare-buste og klassisk Soho-stemning.",
+    "tip": "Perfekt sammen med Carnaby, New Bond Street og Coach & Horses.",
+    "when": "Tjek åbningstider før besøg",
+    "url": "https://www.greeneking.co.uk/pubs/greater-london/shakespeares-head",
+    "tags": [
+      "historic",
+      "soho",
+      "carnaby"
+    ]
+  },
+  {
+    "id": "old-nuns-head",
+    "name": "The Old Nun's Head",
+    "category": "pub",
+    "icon": "🍺",
+    "area": "Nunhead",
+    "address": "15 Nunhead Green, London SE15 3QQ",
+    "lat": 51.4592,
+    "lng": -0.0539,
+    "description": "Prisvindende, queer-drevet lokalpub med pizza, events, quiz og søndagsroast.",
+    "tip": "En destination i Zone 2 — ikke en spontan afstikker fra centrum.",
+    "when": "Tjek åbningstider før besøg",
+    "url": "https://theoldnunshead.co.uk/",
+    "tags": [
+      "historic",
+      "nunhead",
+      "events"
+    ]
+  },
+  {
+    "id": "coach-horses-soho",
+    "name": "Coach & Horses",
+    "category": "pub",
+    "icon": "🍺",
+    "area": "Soho",
+    "address": "29 Greek Street, Soho, London W1D 5DH",
+    "lat": 51.514,
+    "lng": -0.1317,
+    "description": "En af de mest berømte gamle Soho-pubber, tæt på Theatreland og Foyles.",
+    "tip": "God som pre-theatre-pub på West End-ruten.",
+    "when": "Tjek åbningstider før besøg",
+    "url": "https://www.coachandhorsesoldcompton.co.uk/",
+    "tags": [
+      "historic",
+      "soho",
+      "theatreland"
+    ]
+  },
+  {
+    "id": "pride-spitalfields",
+    "name": "The Pride of Spitalfields",
+    "category": "pub",
+    "icon": "🍺",
+    "area": "Spitalfields",
+    "address": "3 Heneage Street, London E1 5LJ",
+    "lat": 51.5221,
+    "lng": -0.075,
+    "description": "Lille uafhængig free house med piano, stærk atmosfære og et godt udvalg af real ale.",
+    "tip": "Ligger perfekt mellem Brick Lane-vintage og Rough Trade East.",
+    "when": "Tjek åbningstider før besøg",
+    "url": "https://camra.org.uk/pubs/pride-of-spitalfields-london-155017",
+    "tags": [
+      "east end",
+      "brick lane",
+      "real ale"
+    ]
+  },
+  {
+    "id": "army-navy",
+    "name": "The Army & Navy",
+    "category": "pub",
+    "icon": "🍺",
+    "area": "Stoke Newington",
+    "address": "1–3 Matthias Road, Stoke Newington, London N16 8NN",
+    "lat": 51.5517,
+    "lng": -0.0798,
+    "description": "Klassisk 1930’er-pub med stor beer garden og stærk lokal stemning.",
+    "tip": "Langt fra basen; vælg den kun som særskilt pubudflugt.",
+    "when": "Tjek åbningstider før besøg",
+    "url": "https://camra.org.uk/pubs/army-navy-stoke-newington-125025",
+    "tags": [
+      "historic",
+      "stoke newington",
+      "beer garden"
+    ]
+  },
+  {
+    "id": "ye-olde-cheshire-cheese",
+    "name": "Ye Olde Cheshire Cheese",
+    "category": "pub",
+    "icon": "🍺",
+    "area": "Fleet Street",
+    "address": "145 Fleet Street, London EC4A 2BP",
+    "lat": 51.5145,
+    "lng": -0.108,
+    "description": "Grade II-historisk pub genopbygget efter Great Fire med labyrint af små rum og kælder.",
+    "tip": "Kombinér med St Etheldreda’s og Ye Olde Mitre på en historisk Holborn-rute.",
+    "when": "Tjek åbningstider før besøg",
+    "url": "https://ye-olde-cheshire-cheese.co.uk/",
+    "tags": [
+      "historic",
+      "fleet street",
+      "literary"
+    ]
+  },
+  {
+    "id": "lamb-and-flag",
+    "name": "The Lamb & Flag",
+    "category": "pub",
+    "icon": "🍺",
+    "area": "Covent Garden",
+    "address": "33 Rose Street, Covent Garden, London WC2E 9EB",
+    "lat": 51.5124,
+    "lng": -0.1251,
+    "description": "Charmerende Grade II-pub med ale, pie og Dickens-forbindelse.",
+    "tip": "Ideel før eller efter Gaucho og Covent Garden-sne.",
+    "when": "Tjek åbningstider før besøg",
+    "url": "https://lambandflagcoventgarden.co.uk/",
+    "tags": [
+      "historic",
+      "covent garden",
+      "ale"
+    ]
+  },
+  {
+    "id": "ye-olde-mitre",
+    "name": "Ye Olde Mitre",
+    "category": "pub",
+    "icon": "🍺",
+    "area": "Holborn",
+    "address": "1 Ely Court, Ely Place, London EC1N 6SJ",
+    "lat": 51.5181,
+    "lng": -0.1084,
+    "description": "Skjult historisk pub i en lille gård ved Ely Place — en af Londons mest atmosfæriske puboplevelser.",
+    "tip": "Gå hertil i dagslys; den kan være svær at finde første gang.",
+    "when": "Tjek åbningstider før besøg",
+    "url": "https://yeoldemitreholborn.co.uk/",
+    "tags": [
+      "historic",
+      "holborn",
+      "hidden"
+    ]
+  },
+  {
+    "id": "prospect-of-whitby",
+    "name": "The Prospect of Whitby",
+    "category": "pub",
+    "icon": "🍺",
+    "area": "Wapping",
+    "address": "57 Wapping Wall, Wapping, London E1W 3SH",
+    "lat": 51.504,
+    "lng": -0.056,
+    "description": "Historisk riverside tavern fra 1520 med Thames-udsigt, terrasse og originalt stengulv.",
+    "tip": "En særlig østlig flodudflugt — kombiner med St Katharine Docks.",
+    "when": "Tjek åbningstider før besøg",
+    "url": "https://www.greeneking.co.uk/pubs/greater-london/prospect-of-whitby",
+    "tags": [
+      "riverside",
+      "wapping",
+      "historic"
+    ]
+  },
+  {
+    "id": "george-inn",
+    "name": "The George Inn",
+    "category": "pub",
+    "icon": "🍺",
+    "area": "Southwark",
+    "address": "77 Borough High Street, Southwark, London SE1 1NH",
+    "lat": 51.5042,
+    "lng": -0.09,
+    "description": "Londons sidste galleried inn, Grade I-listet og ejet af National Trust.",
+    "tip": "Kombinér med Borough Market, Anchor Bankside og Southbank.",
+    "when": "Tjek åbningstider før besøg",
+    "url": "https://www.nationaltrust.org.uk/visit/london/george-inn",
+    "tags": [
+      "historic",
+      "national trust",
+      "southwark"
+    ]
+  },
+  {
+    "id": "mayflower-rotherhithe",
+    "name": "The Mayflower",
+    "category": "pub",
+    "icon": "🍺",
+    "area": "Rotherhithe",
+    "address": "117 Rotherhithe Street, London SE16 4NF",
+    "lat": 51.5018,
+    "lng": -0.0536,
+    "description": "Lyslevende riverside-pub med jetty, åben ild og Mayflower-historie.",
+    "tip": "Vælg den på en Thames-udflugt, ikke sammen med West End.",
+    "when": "Tjek åbningstider før besøg",
+    "url": "https://mayflowerpub.co.uk/",
+    "tags": [
+      "riverside",
+      "rotherhithe",
+      "historic"
+    ]
+  },
+  {
+    "id": "french-house",
+    "name": "The French House",
+    "category": "pub",
+    "icon": "🍺",
+    "area": "Soho",
+    "address": "49 Dean Street, Soho, London W1D 5BG",
+    "lat": 51.5131,
+    "lng": -0.1327,
+    "description": "Ikonisk, lille Soho-pub uden musik, TV og maskiner — kendt for samtale, vin og champagne.",
+    "tip": "Gå efter pubben og ikke kun restauranten ovenpå; telefonfri atmosfære.",
+    "when": "Tjek åbningstider før besøg",
+    "url": "https://frenchhousesoho.com/",
+    "tags": [
+      "historic",
+      "soho",
+      "wine"
+    ]
+  },
+  {
+    "id": "blackfriar",
+    "name": "The Blackfriar",
+    "category": "pub",
+    "icon": "🍺",
+    "area": "Blackfriars",
+    "address": "174 Queen Victoria Street, London EC4V 4EG",
+    "lat": 51.512,
+    "lng": -0.1033,
+    "description": "Art Nouveau Grade II-pub med mosaikker, relieffer og friar-figurer fra 1875.",
+    "tip": "En oplagt historisk pub på ruten St Paul’s → Millennium Bridge → Tate.",
+    "when": "Tjek åbningstider før besøg",
+    "url": "https://www.nicholsonspubs.co.uk/restaurants/london/theblackfriarblackfriarslondon",
+    "tags": [
+      "historic",
+      "art nouveau",
+      "blackfriars"
+    ]
+  },
+  {
+    "id": "spaniards-inn",
+    "name": "The Spaniards Inn",
+    "category": "pub",
+    "icon": "🍺",
+    "area": "Hampstead",
+    "address": "Spaniards Road, Hampstead, London NW3 7JJ",
+    "lat": 51.57,
+    "lng": -0.179,
+    "description": "Grade II-pub fra 1585 ved Hampstead Heath med åben ild, have og Dickens/Keats-historie.",
+    "tip": "En hel udflugt til Hampstead Heath — langt fra jeres base, men meget stemningsfuld.",
+    "when": "Tjek åbningstider før besøg",
+    "url": "https://www.thespaniardshampstead.co.uk/",
+    "tags": [
+      "historic",
+      "hampstead",
+      "heath"
+    ]
   }
 ]
