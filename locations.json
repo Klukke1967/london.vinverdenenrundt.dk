@@ -1346,5 +1346,25 @@
       "art nouveau",
       "blackfriars"
     ]
+  },
+  {
+    "id": "st-martin-crypt",
+    "name": "Café in the Crypt · St Martin-in-the-Fields",
+    "category": "food",
+    "icon": "🕯️",
+    "area": "Trafalgar Square",
+    "address": "St Martin-in-the-Fields, Trafalgar Square, London WC2N 4JH",
+    "lat": 51.508,
+    "lng": -0.1261,
+    "description": "Stemningsfuld café i en 1720’er-krypt med slidte gravsten som gulv, lave murstenshvælvinger og varm belysning. Kirken ovenover er royal parish church, og Nell Gwyn ligger begravet her.",
+    "tip": "Gå ned via glas-pavillonen på Church Path. Kombinér caféen med London Brass Rubbing Centre og Trafalgar Square efter mørkets frembrud.",
+    "when": "Typisk dagligt fra kl. 10/11 · tjek lukketid",
+    "url": "https://stmartin-in-the-fields.org/visitor-information/cafe-in-the-crypt/",
+    "tags": [
+      "crypt",
+      "cafe",
+      "brass rubbing",
+      "trafalgar square"
+    ]
   }
 ]
