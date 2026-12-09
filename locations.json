@@ -1366,5 +1366,27 @@
       "brass rubbing",
       "trafalgar square"
     ]
+  },
+  {
+    "id": "hawksmoor-st-pancras",
+    "name": "Hawksmoor St Pancras & The Martini Bar",
+    "category": "food",
+    "icon": "🍸",
+    "area": "King's Cross / St Pancras",
+    "address": "St. Pancras Renaissance Hotel, Euston Road, London NW1 2AR",
+    "lat": 51.5299,
+    "lng": -0.1258,
+    "description": "Legendarisk steakhouse og overdådig cocktailbar i Sir George Gilbert Scotts ikoniske victorianske gotiske mesterværk ved St Pancras. Her serveres britiske bøffer i absolut topklasse og byens koldeste martinis i spektakulære, højloftede rammer.",
+    "tip": "Prøv The Martini Bar med en iskold sub-zero martini eller Pink Gibson, flankeret af bar bites som Scotch olives med smeltet blue cheese eller hash browns med kaviar.",
+    "when": "Aften & frokost · book bord i god tid",
+    "url": "https://thehawksmoor.com/locations/st-pancras/martini-bar",
+    "tags": [
+      "steakhouse",
+      "martini bar",
+      "cocktails",
+      "st pancras",
+      "kings cross",
+      "dinner"
+    ]
   }
 ]
